@@ -1,0 +1,34 @@
+<html>
+<body>
+
+<form onsubmit="return f()">
+Username: <input type="text" id="u"><br><br>
+Password: <input type="password" id="p"><br><br>
+<input type="submit" value="Login">
+</form>
+
+<script>
+function f()
+{
+    var u = document.getElementById("u").value;
+    var p = document.getElementById("p").value;
+
+    if(u=="" || p=="")
+    {
+        alert("Fill all fields");
+        return false;
+    }
+
+    if(p.length < 6)
+    {
+        alert("Password must be 6 characters");
+        return false;
+    }
+
+    alert("Login Successful");
+    return true;
+}
+</script>
+
+</body>
+</html>
